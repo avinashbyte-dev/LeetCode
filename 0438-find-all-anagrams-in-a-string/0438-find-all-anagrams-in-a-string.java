@@ -1,46 +1,36 @@
 class Solution {
     public List<Integer> findAnagrams(String s, String p) {
-        List<Integer> ans = new ArrayList<>();
+        int l = 0;
+        HashMap<Character,Integer> map1 = new HashMap<>();
+        HashMap<Character,Integer> map2 = new HashMap<>();
 
-        if (p.length() > s.length()) return ans;
+        int k = p.length();
+        for(int r=0;r<p.length();r++){
+            map1.put(p.charAt(r),map1.getOrDefault(p.charAt(r),0)+1);
 
-        int[] freq = new int[26];
 
-        // Frequency of characters in p
-        for (char c : p.toCharArray()) {
-            freq[c - 'a']++;
         }
+        // a:1 ,b:1,c:1
+        ArrayList<Integer> li = new ArrayList<>();
+        for(int r=0;r<s.length();r++){
+            map2.put(s.charAt(r),map2.getOrDefault(s.charAt(r),0)+1);
 
-        int left = 0;
-        int right = 0;
-        int count = p.length();
-
-        while (right < s.length()) {
-
-            // Add current character to window
-            if (freq[s.charAt(right) - 'a'] > 0) {
-                count--;
-            }
-
-            freq[s.charAt(right) - 'a']--;
-            right++;
-
-            // Window becomes larger than p
-            if (right - left > p.length()) {
-                if (freq[s.charAt(left) - 'a'] >= 0) {
-                    count++;
+            if(r-l+1 == k){
+                if(map1.equals(map2)){
+                    li.add(l);
                 }
+                map2.put(s.charAt(l),map2.get(s.charAt(l)) - 1);
+                if(map2.get(s.charAt(l)) == 0){
+                    map2.remove(s.charAt(l));
+                }
+                l++;
 
-                freq[s.charAt(left) - 'a']++;
-                left++;
             }
 
-            // All required characters are present
-            if (count == 0) {
-                ans.add(left);
-            }
+
         }
 
-        return ans;
+        return li;
+
     }
 }
