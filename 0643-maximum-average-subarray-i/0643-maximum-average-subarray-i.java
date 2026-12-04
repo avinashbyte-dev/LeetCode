@@ -7,7 +7,9 @@ class Solution {
         for(int r = 0;r<nums.length;r++){
             sum += nums[r];
             if(r-l+1 == k){
-                max = Math.max(sum,max);
+                if(sum>max){
+                    max = sum;
+                }
                 sum = sum - nums[l];
                 l = l+1;
             }
