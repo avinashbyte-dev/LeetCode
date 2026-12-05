@@ -18,6 +18,7 @@
 | [0283-move-zeroes](https://github.com/avinashbyte-dev/LeetCode/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/avinashbyte-dev/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/avinashbyte-dev/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0523-continuous-subarray-sum](https://github.com/avinashbyte-dev/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/avinashbyte-dev/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/avinashbyte-dev/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0977-squares-of-a-sorted-array](https://github.com/avinashbyte-dev/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
@@ -43,6 +44,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/avinashbyte-dev/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/avinashbyte-dev/LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/avinashbyte-dev/LeetCode/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0523-continuous-subarray-sum](https://github.com/avinashbyte-dev/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/avinashbyte-dev/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/avinashbyte-dev/LeetCode/tree/master/0567-permutation-in-string) |
 | [2540-minimum-common-value](https://github.com/avinashbyte-dev/LeetCode/tree/master/2540-minimum-common-value) |
@@ -128,6 +130,7 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/avinashbyte-dev/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
+| [0523-continuous-subarray-sum](https://github.com/avinashbyte-dev/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/avinashbyte-dev/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 ## Math
 |  |
@@ -135,6 +138,7 @@
 | [0002-add-two-numbers](https://github.com/avinashbyte-dev/LeetCode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/avinashbyte-dev/LeetCode/tree/master/0009-palindrome-number) |
 | [0043-multiply-strings](https://github.com/avinashbyte-dev/LeetCode/tree/master/0043-multiply-strings) |
+| [0523-continuous-subarray-sum](https://github.com/avinashbyte-dev/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [2614-prime-in-diagonal](https://github.com/avinashbyte-dev/LeetCode/tree/master/2614-prime-in-diagonal) |
 ## Greedy
 |  |
@@ -204,4 +208,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/avinashbyte-dev/LeetCode/tree/master/0169-majority-element) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/avinashbyte-dev/LeetCode/tree/master/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->
