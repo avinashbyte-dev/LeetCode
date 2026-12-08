@@ -23,6 +23,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/avinashbyte-dev/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/avinashbyte-dev/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0977-squares-of-a-sorted-array](https://github.com/avinashbyte-dev/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
+| [0997-find-the-town-judge](https://github.com/avinashbyte-dev/LeetCode/tree/master/0997-find-the-town-judge) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/avinashbyte-dev/LeetCode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2503-maximum-number-of-points-from-grid-queries](https://github.com/avinashbyte-dev/LeetCode/tree/master/2503-maximum-number-of-points-from-grid-queries) |
 | [2540-minimum-common-value](https://github.com/avinashbyte-dev/LeetCode/tree/master/2540-minimum-common-value) |
@@ -49,6 +50,7 @@
 | [0523-continuous-subarray-sum](https://github.com/avinashbyte-dev/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/avinashbyte-dev/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/avinashbyte-dev/LeetCode/tree/master/0567-permutation-in-string) |
+| [0997-find-the-town-judge](https://github.com/avinashbyte-dev/LeetCode/tree/master/0997-find-the-town-judge) |
 | [2540-minimum-common-value](https://github.com/avinashbyte-dev/LeetCode/tree/master/2540-minimum-common-value) |
 | [2784-check-if-array-is-good](https://github.com/avinashbyte-dev/LeetCode/tree/master/2784-check-if-array-is-good) |
 ## Sorting
@@ -235,6 +237,7 @@
 |  |
 | ------- |
 | [0841-keys-and-rooms](https://github.com/avinashbyte-dev/LeetCode/tree/master/0841-keys-and-rooms) |
+| [0997-find-the-town-judge](https://github.com/avinashbyte-dev/LeetCode/tree/master/0997-find-the-town-judge) |
 | [1971-find-if-path-exists-in-graph](https://github.com/avinashbyte-dev/LeetCode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [3898-find-the-degree-of-each-vertex](https://github.com/avinashbyte-dev/LeetCode/tree/master/3898-find-the-degree-of-each-vertex) |
 <!---LeetCode Topics End-->
