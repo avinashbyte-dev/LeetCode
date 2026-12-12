@@ -43,6 +43,7 @@
 | [0049-group-anagrams](https://github.com/avinashbyte-dev/LeetCode/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/avinashbyte-dev/LeetCode/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/avinashbyte-dev/LeetCode/tree/master/0128-longest-consecutive-sequence) |
+| [0133-clone-graph](https://github.com/avinashbyte-dev/LeetCode/tree/main/0133-clone-graph/) | Medium |
 | [0169-majority-element](https://github.com/avinashbyte-dev/LeetCode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/avinashbyte-dev/LeetCode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/avinashbyte-dev/LeetCode/tree/master/0242-valid-anagram) |
@@ -214,6 +215,7 @@
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0133-clone-graph](https://github.com/avinashbyte-dev/LeetCode/tree/main/0133-clone-graph/) | Medium |
 | [0200-number-of-islands](https://github.com/avinashbyte-dev/LeetCode/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/avinashbyte-dev/LeetCode/tree/main/0547-number-of-provinces/) | Medium |
 | [0841-keys-and-rooms](https://github.com/avinashbyte-dev/LeetCode/tree/master/0841-keys-and-rooms) |
@@ -247,6 +249,7 @@
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0133-clone-graph](https://github.com/avinashbyte-dev/LeetCode/tree/main/0133-clone-graph/) | Medium |
 | [0200-number-of-islands](https://github.com/avinashbyte-dev/LeetCode/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/avinashbyte-dev/LeetCode/tree/main/0547-number-of-provinces/) | Medium |
 | [0841-keys-and-rooms](https://github.com/avinashbyte-dev/LeetCode/tree/master/0841-keys-and-rooms) |
@@ -254,6 +257,7 @@
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0133-clone-graph](https://github.com/avinashbyte-dev/LeetCode/tree/main/0133-clone-graph/) | Medium |
 | [0547-number-of-provinces](https://github.com/avinashbyte-dev/LeetCode/tree/main/0547-number-of-provinces/) | Medium |
 | [0841-keys-and-rooms](https://github.com/avinashbyte-dev/LeetCode/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/avinashbyte-dev/LeetCode/tree/master/0997-find-the-town-judge) |
