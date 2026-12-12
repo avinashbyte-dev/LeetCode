@@ -87,6 +87,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/avinashbyte-dev/LeetCode/tree/master/0424-longest-repeating-character-replacement) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/avinashbyte-dev/LeetCode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/avinashbyte-dev/LeetCode/tree/master/0567-permutation-in-string) |
+| [0649-dota2-senate](https://github.com/avinashbyte-dev/LeetCode/tree/main/0649-dota2-senate/) | Medium |
 | [2810-faulty-keyboard](https://github.com/avinashbyte-dev/LeetCode/tree/master/2810-faulty-keyboard) |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -161,6 +162,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/avinashbyte-dev/LeetCode/tree/master/0011-container-with-most-water) |
+| [0649-dota2-senate](https://github.com/avinashbyte-dev/LeetCode/tree/main/0649-dota2-senate/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -236,6 +238,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/avinashbyte-dev/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [0649-dota2-senate](https://github.com/avinashbyte-dev/LeetCode/tree/main/0649-dota2-senate/) | Medium |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/avinashbyte-dev/LeetCode/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
 | [2762-continuous-subarrays](https://github.com/avinashbyte-dev/LeetCode/tree/main/2762-continuous-subarrays/) | Medium |
 ## Boyer–Moore Majority Vote Algorithm
