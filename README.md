@@ -27,6 +27,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/avinashbyte-dev/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [0994-rotting-oranges](https://github.com/avinashbyte-dev/LeetCode/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/avinashbyte-dev/LeetCode/tree/master/0997-find-the-town-judge) |
+| [1054-distant-barcodes](https://github.com/avinashbyte-dev/LeetCode/tree/main/1054-distant-barcodes/) | Medium |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/avinashbyte-dev/LeetCode/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/avinashbyte-dev/LeetCode/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/avinashbyte-dev/LeetCode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
@@ -59,6 +60,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/avinashbyte-dev/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/avinashbyte-dev/LeetCode/tree/master/0567-permutation-in-string) |
 | [0997-find-the-town-judge](https://github.com/avinashbyte-dev/LeetCode/tree/master/0997-find-the-town-judge) |
+| [1054-distant-barcodes](https://github.com/avinashbyte-dev/LeetCode/tree/main/1054-distant-barcodes/) | Medium |
 | [2540-minimum-common-value](https://github.com/avinashbyte-dev/LeetCode/tree/master/2540-minimum-common-value) |
 | [2784-check-if-array-is-good](https://github.com/avinashbyte-dev/LeetCode/tree/master/2784-check-if-array-is-good) |
 ## Sorting
@@ -73,6 +75,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/avinashbyte-dev/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0853-car-fleet](https://github.com/avinashbyte-dev/LeetCode/tree/master/0853-car-fleet) |
 | [0977-squares-of-a-sorted-array](https://github.com/avinashbyte-dev/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
+| [1054-distant-barcodes](https://github.com/avinashbyte-dev/LeetCode/tree/main/1054-distant-barcodes/) | Medium |
 | [2503-maximum-number-of-points-from-grid-queries](https://github.com/avinashbyte-dev/LeetCode/tree/master/2503-maximum-number-of-points-from-grid-queries) |
 | [2784-check-if-array-is-good](https://github.com/avinashbyte-dev/LeetCode/tree/master/2784-check-if-array-is-good) |
 ## String
@@ -121,6 +124,7 @@
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/avinashbyte-dev/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/avinashbyte-dev/LeetCode/tree/main/0355-design-twitter/) | Medium |
+| [1054-distant-barcodes](https://github.com/avinashbyte-dev/LeetCode/tree/main/1054-distant-barcodes/) | Medium |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/avinashbyte-dev/LeetCode/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
 | [2503-maximum-number-of-points-from-grid-queries](https://github.com/avinashbyte-dev/LeetCode/tree/master/2503-maximum-number-of-points-from-grid-queries) |
 | [2762-continuous-subarrays](https://github.com/avinashbyte-dev/LeetCode/tree/main/2762-continuous-subarrays/) | Medium |
@@ -134,6 +138,7 @@
 | [0169-majority-element](https://github.com/avinashbyte-dev/LeetCode/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/avinashbyte-dev/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/avinashbyte-dev/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
+| [1054-distant-barcodes](https://github.com/avinashbyte-dev/LeetCode/tree/main/1054-distant-barcodes/) | Medium |
 ## Quickselect
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -165,6 +170,7 @@
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/avinashbyte-dev/LeetCode/tree/master/0011-container-with-most-water) |
 | [0649-dota2-senate](https://github.com/avinashbyte-dev/LeetCode/tree/master/0649-dota2-senate) |
+| [1054-distant-barcodes](https://github.com/avinashbyte-dev/LeetCode/tree/main/1054-distant-barcodes/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
