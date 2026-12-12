@@ -24,6 +24,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/avinashbyte-dev/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/avinashbyte-dev/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0853-car-fleet](https://github.com/avinashbyte-dev/LeetCode/tree/master/0853-car-fleet) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/avinashbyte-dev/LeetCode/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/avinashbyte-dev/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [0994-rotting-oranges](https://github.com/avinashbyte-dev/LeetCode/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/avinashbyte-dev/LeetCode/tree/master/0997-find-the-town-judge) |
@@ -76,6 +77,7 @@
 | [0347-top-k-frequent-elements](https://github.com/avinashbyte-dev/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/avinashbyte-dev/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0853-car-fleet](https://github.com/avinashbyte-dev/LeetCode/tree/master/0853-car-fleet) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/avinashbyte-dev/LeetCode/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/avinashbyte-dev/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1054-distant-barcodes](https://github.com/avinashbyte-dev/LeetCode/tree/main/1054-distant-barcodes/) | Medium |
 | [2503-maximum-number-of-points-from-grid-queries](https://github.com/avinashbyte-dev/LeetCode/tree/master/2503-maximum-number-of-points-from-grid-queries) |
@@ -223,6 +225,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0043-multiply-strings](https://github.com/avinashbyte-dev/LeetCode/tree/master/0043-multiply-strings) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/avinashbyte-dev/LeetCode/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 | [2660-determine-the-winner-of-a-bowling-game](https://github.com/avinashbyte-dev/LeetCode/tree/master/2660-determine-the-winner-of-a-bowling-game) |
 | [2810-faulty-keyboard](https://github.com/avinashbyte-dev/LeetCode/tree/master/2810-faulty-keyboard) |
 ## Linked List
@@ -253,6 +256,7 @@
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/avinashbyte-dev/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0649-dota2-senate](https://github.com/avinashbyte-dev/LeetCode/tree/master/0649-dota2-senate) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/avinashbyte-dev/LeetCode/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/avinashbyte-dev/LeetCode/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
 | [2762-continuous-subarrays](https://github.com/avinashbyte-dev/LeetCode/tree/main/2762-continuous-subarrays/) | Medium |
 ## Boyer–Moore Majority Vote Algorithm
