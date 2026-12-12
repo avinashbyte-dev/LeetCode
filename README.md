@@ -24,6 +24,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/avinashbyte-dev/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/avinashbyte-dev/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0853-car-fleet](https://github.com/avinashbyte-dev/LeetCode/tree/master/0853-car-fleet) |
+| [0907-sum-of-subarray-minimums](https://github.com/avinashbyte-dev/LeetCode/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [0950-reveal-cards-in-increasing-order](https://github.com/avinashbyte-dev/LeetCode/tree/main/0950-reveal-cards-in-increasing-order/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/avinashbyte-dev/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [0994-rotting-oranges](https://github.com/avinashbyte-dev/LeetCode/tree/master/0994-rotting-oranges) |
@@ -182,6 +183,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/avinashbyte-dev/LeetCode/tree/master/0042-trapping-rain-water) |
+| [0907-sum-of-subarray-minimums](https://github.com/avinashbyte-dev/LeetCode/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/avinashbyte-dev/LeetCode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 ## Stack
 | Problem Name | Difficulty |
@@ -189,12 +191,14 @@
 | [0042-trapping-rain-water](https://github.com/avinashbyte-dev/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/avinashbyte-dev/LeetCode/tree/master/0071-simplify-path) |
 | [0853-car-fleet](https://github.com/avinashbyte-dev/LeetCode/tree/master/0853-car-fleet) |
+| [0907-sum-of-subarray-minimums](https://github.com/avinashbyte-dev/LeetCode/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/avinashbyte-dev/LeetCode/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/avinashbyte-dev/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0853-car-fleet](https://github.com/avinashbyte-dev/LeetCode/tree/master/0853-car-fleet) |
+| [0907-sum-of-subarray-minimums](https://github.com/avinashbyte-dev/LeetCode/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/avinashbyte-dev/LeetCode/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 ## Sliding Window
 | Problem Name | Difficulty |
