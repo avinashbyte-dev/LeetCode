@@ -108,6 +108,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/avinashbyte-dev/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/avinashbyte-dev/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/avinashbyte-dev/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0234-palindrome-linked-list](https://github.com/avinashbyte-dev/LeetCode/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0283-move-zeroes](https://github.com/avinashbyte-dev/LeetCode/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/avinashbyte-dev/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0567-permutation-in-string](https://github.com/avinashbyte-dev/LeetCode/tree/master/0567-permutation-in-string) |
@@ -193,6 +194,7 @@
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/avinashbyte-dev/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/avinashbyte-dev/LeetCode/tree/master/0071-simplify-path) |
+| [0234-palindrome-linked-list](https://github.com/avinashbyte-dev/LeetCode/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0735-asteroid-collision](https://github.com/avinashbyte-dev/LeetCode/tree/main/0735-asteroid-collision/) | Medium |
 | [0853-car-fleet](https://github.com/avinashbyte-dev/LeetCode/tree/master/0853-car-fleet) |
 | [0907-sum-of-subarray-minimums](https://github.com/avinashbyte-dev/LeetCode/tree/main/0907-sum-of-subarray-minimums/) | Medium |
@@ -242,11 +244,13 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/avinashbyte-dev/LeetCode/tree/master/0002-add-two-numbers) |
+| [0234-palindrome-linked-list](https://github.com/avinashbyte-dev/LeetCode/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0355-design-twitter](https://github.com/avinashbyte-dev/LeetCode/tree/main/0355-design-twitter/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/avinashbyte-dev/LeetCode/tree/master/0002-add-two-numbers) |
+| [0234-palindrome-linked-list](https://github.com/avinashbyte-dev/LeetCode/tree/main/0234-palindrome-linked-list/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
