@@ -29,6 +29,7 @@
 | [0997-find-the-town-judge](https://github.com/avinashbyte-dev/LeetCode/tree/master/0997-find-the-town-judge) |
 | [1054-distant-barcodes](https://github.com/avinashbyte-dev/LeetCode/tree/main/1054-distant-barcodes/) | Medium |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/avinashbyte-dev/LeetCode/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
+| [1488-avoid-flood-in-the-city](https://github.com/avinashbyte-dev/LeetCode/tree/main/1488-avoid-flood-in-the-city/) | Medium |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/avinashbyte-dev/LeetCode/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/avinashbyte-dev/LeetCode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2503-maximum-number-of-points-from-grid-queries](https://github.com/avinashbyte-dev/LeetCode/tree/master/2503-maximum-number-of-points-from-grid-queries) |
@@ -61,6 +62,7 @@
 | [0567-permutation-in-string](https://github.com/avinashbyte-dev/LeetCode/tree/master/0567-permutation-in-string) |
 | [0997-find-the-town-judge](https://github.com/avinashbyte-dev/LeetCode/tree/master/0997-find-the-town-judge) |
 | [1054-distant-barcodes](https://github.com/avinashbyte-dev/LeetCode/tree/main/1054-distant-barcodes/) | Medium |
+| [1488-avoid-flood-in-the-city](https://github.com/avinashbyte-dev/LeetCode/tree/main/1488-avoid-flood-in-the-city/) | Medium |
 | [2540-minimum-common-value](https://github.com/avinashbyte-dev/LeetCode/tree/master/2540-minimum-common-value) |
 | [2784-check-if-array-is-good](https://github.com/avinashbyte-dev/LeetCode/tree/master/2784-check-if-array-is-good) |
 ## Sorting
@@ -113,6 +115,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/avinashbyte-dev/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/avinashbyte-dev/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/avinashbyte-dev/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [1488-avoid-flood-in-the-city](https://github.com/avinashbyte-dev/LeetCode/tree/main/1488-avoid-flood-in-the-city/) | Medium |
 | [2540-minimum-common-value](https://github.com/avinashbyte-dev/LeetCode/tree/master/2540-minimum-common-value) |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -126,6 +129,7 @@
 | [0355-design-twitter](https://github.com/avinashbyte-dev/LeetCode/tree/main/0355-design-twitter/) | Medium |
 | [1054-distant-barcodes](https://github.com/avinashbyte-dev/LeetCode/tree/main/1054-distant-barcodes/) | Medium |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/avinashbyte-dev/LeetCode/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
+| [1488-avoid-flood-in-the-city](https://github.com/avinashbyte-dev/LeetCode/tree/main/1488-avoid-flood-in-the-city/) | Medium |
 | [2503-maximum-number-of-points-from-grid-queries](https://github.com/avinashbyte-dev/LeetCode/tree/master/2503-maximum-number-of-points-from-grid-queries) |
 | [2762-continuous-subarrays](https://github.com/avinashbyte-dev/LeetCode/tree/main/2762-continuous-subarrays/) | Medium |
 ## Bucket Sort
@@ -171,6 +175,7 @@
 | [0011-container-with-most-water](https://github.com/avinashbyte-dev/LeetCode/tree/master/0011-container-with-most-water) |
 | [0649-dota2-senate](https://github.com/avinashbyte-dev/LeetCode/tree/master/0649-dota2-senate) |
 | [1054-distant-barcodes](https://github.com/avinashbyte-dev/LeetCode/tree/main/1054-distant-barcodes/) | Medium |
+| [1488-avoid-flood-in-the-city](https://github.com/avinashbyte-dev/LeetCode/tree/main/1488-avoid-flood-in-the-city/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
